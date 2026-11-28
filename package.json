@@ -1,0 +1,14 @@
+{
+  "name": "my-project",
+  "version": "1.0.0",
+  "description": "AI Development Project",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsx build.ts",
+    "lint": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT"
+}
