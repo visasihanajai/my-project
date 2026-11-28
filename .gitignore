@@ -1,0 +1,10 @@
+# See https://github.com/github/gitignore/tree/main/Node
+
+node_modules
+dist
+*.env
+*.log
+*.pem
+*.key
+*.cert
+.env.*
